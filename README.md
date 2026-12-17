@@ -1,3 +1,4 @@
+
 # PathAble – Community Accessibility Intelligence Platform
 
 PathAble is a MERN stack-based community accessibility platform designed to help wheelchair users and people with mobility challenges identify obstacles and find more accessible travel routes.
@@ -208,5 +209,3 @@ All generated changes were reviewed through application testing and build verifi
 GitHub: https://github.com/Sainavikannan/PathAble
 
 ---
-
-**PathAble – Making Travel More Accessible Through Community Intelligence.**
