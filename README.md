@@ -157,6 +157,23 @@ The following workflows were manually tested:
 - Accessibility preference selection.
 - Saving and deleting routes.
 
+## Screenshots
+
+### User Dashboard
+![User Dashboard](screenshots/user-dashboard.png)
+
+### Accessibility Map
+![Accessibility Map](screenshots/accessibility-map.png)
+
+### Accessible Routes
+![Accessible Routes](screenshots/accessible-routes.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### Manage Reports
+![Manage Reports](screenshots/manage-reports.png)
+
 ## AI Development Experience – CodeZero
 
 CodeZero AI IDE was used as a development assistant during the project.
