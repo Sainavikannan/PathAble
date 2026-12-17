@@ -160,19 +160,19 @@ The following workflows were manually tested:
 ## Screenshots
 
 ### User Dashboard
-![User Dashboard](screenshots/user-dashboard.png)
+![User Dashboard](screenshots/user-dashboard.png.png)
 
 ### Accessibility Map
-![Accessibility Map](screenshots/accessibility-map.png)
+![Accessibility Map](screenshots/accessibility-map.png.png)
 
 ### Accessible Routes
-![Accessible Routes](screenshots/accessible-routes.png)
+![Accessible Routes](screenshots/accessible-routes.png.png)
 
 ### Admin Dashboard
-![Admin Dashboard](screenshots/admin-dashboard.png)
+![Admin Dashboard](screenshots/admin-dashboard.png.png)
 
 ### Manage Reports
-![Manage Reports](screenshots/manage-reports.png)
+![Manage Reports](screenshots/manage-reports.png.png)
 
 ## AI Development Experience – CodeZero
 
