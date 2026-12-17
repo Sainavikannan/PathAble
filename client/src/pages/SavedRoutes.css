@@ -1,0 +1,136 @@
+
+.saved-routes-container {
+    min-height: 100vh;
+    padding: 50px 7%;
+    background: #f4f8f8;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.saved-routes-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.saved-routes-header h1 {
+    color: #123c3a;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.saved-routes-header p {
+    color: #647574;
+    font-size: 16px;
+}
+
+.saved-routes-list {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    gap: 25px;
+}
+
+.saved-route-card {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    border: 1px solid #e2ecea;
+}
+
+.saved-route-card h2 {
+    color: #16877e;
+    margin-bottom: 20px;
+}
+
+.saved-route-card p {
+    color: #52615f;
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+.saved-route-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.saved-route-stats div {
+    background: #eaf5f3;
+    padding: 18px 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.saved-route-stats strong {
+    display: block;
+    color: #123c3a;
+    font-size: 20px;
+    margin-bottom: 7px;
+}
+
+.saved-route-stats span {
+    color: #647574;
+    font-size: 13px;
+}
+
+.delete-saved-route {
+    margin-top: 15px;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #dc2626;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.delete-saved-route:hover {
+    background: #b91c1c;
+}
+
+.no-saved-routes {
+    max-width: 700px;
+    margin: auto;
+    padding: 45px 25px;
+    text-align: center;
+    background: white;
+    border-radius: 14px;
+}
+
+.no-saved-routes h2 {
+    color: #123c3a;
+    margin-bottom: 12px;
+}
+
+.no-saved-routes p {
+    color: #647574;
+    line-height: 1.6;
+}
+
+.saved-route-message {
+    max-width: 900px;
+    margin: 0 auto 20px;
+    color: #16877e;
+    text-align: center;
+    font-weight: 600;
+}
+
+@media (max-width: 650px) {
+    .saved-routes-container {
+        padding: 30px 5%;
+    }
+
+    .saved-routes-header h1 {
+        font-size: 28px;
+    }
+
+    .saved-route-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .saved-route-card {
+        padding: 20px;
+    }
+}

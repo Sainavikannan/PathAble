@@ -1,0 +1,125 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.view-reports-container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 5%;
+    background: #f3f7f6;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+.view-reports-header {
+    margin-bottom: 35px;
+}
+
+.view-reports-header h1 {
+    color: #087f70;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.view-reports-header p {
+    color: #66777b;
+    margin-bottom: 20px;
+}
+
+.view-reports-header a {
+    color: #087f70;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.view-reports-header a:hover {
+    text-decoration: underline;
+}
+
+.reports-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.report-item {
+    min-width: 0;
+    width: 100%;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+    border-left: 5px solid #087f70;
+    overflow-wrap: anywhere;
+}
+
+.report-item h2 {
+    color: #20343b;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.report-item p {
+    color: #66777b;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.report-item strong {
+    color: #20343b;
+}
+
+.status {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.status.pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.status.verified {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.status.rejected {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.status.resolved {
+    background: #d4edda;
+    color: #155724;
+}
+
+.error-message {
+    color: #d93025;
+    margin-top: 20px;
+}
+
+.empty-message {
+    color: #66777b;
+    margin-top: 25px;
+}
+
+@media (max-width: 600px) {
+    .view-reports-container {
+        padding: 25px 15px;
+    }
+
+    .view-reports-header h1 {
+        font-size: 26px;
+    }
+
+    .report-item {
+        padding: 20px;
+    }
+}

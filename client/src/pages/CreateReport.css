@@ -1,0 +1,124 @@
+
+.report-container {
+    min-height: 100vh;
+    background: #f3f7f6;
+    padding: 45px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    font-family: Arial, sans-serif;
+}
+
+.report-card {
+    width: 100%;
+    max-width: 650px;
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.report-card h1 {
+    color: #087f70;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.report-card > p {
+    color: #66777b;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.report-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.report-card label {
+    color: #20343b;
+    font-weight: bold;
+    margin-bottom: 8px;
+    margin-top: 15px;
+}
+
+.report-card input,
+.report-card textarea,
+.report-card select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5dfdc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    background: #fff;
+}
+
+.report-card input:focus,
+.report-card textarea:focus,
+.report-card select:focus {
+    border-color: #087f70;
+    box-shadow: 0 0 0 3px rgba(8, 127, 112, 0.1);
+}
+
+.report-card textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.report-card button {
+    margin-top: 25px;
+    padding: 14px;
+    background: #087f70;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.report-card button:hover {
+    background: #05685c;
+}
+
+.report-card button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.report-card > a {
+    display: inline-block;
+    margin-top: 22px;
+    color: #087f70;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.report-card > a:hover {
+    text-decoration: underline;
+}
+
+.report-card .error-message {
+    color: #d93025;
+    margin-top: 15px;
+}
+
+.report-card .success-message {
+    color: #16834a;
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+    .report-container {
+        padding: 20px 12px;
+    }
+
+    .report-card {
+        padding: 22px;
+    }
+
+    .report-card h1 {
+        font-size: 25px;
+    }
+}

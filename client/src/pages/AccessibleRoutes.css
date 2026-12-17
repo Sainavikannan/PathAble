@@ -1,0 +1,106 @@
+.accessible-routes-container {
+    min-height: 100vh;
+    padding: 50px 7%;
+    background: #f4f8f8;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.routes-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.routes-header h1 {
+    color: #123c3a;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.routes-header p {
+    color: #647574;
+    font-size: 16px;
+}
+
+.route-search-form {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.route-input-group {
+    margin-bottom: 25px;
+}
+
+.route-input-group label {
+    display: block;
+    margin-bottom: 10px;
+    color: #234b48;
+    font-weight: 600;
+}
+
+.route-input-group input,
+.route-input-group select { 
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #d5e1df;
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.route-input-group input:focus {
+    border-color: #16877e;
+}
+
+.route-search-form button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 9px;
+    background: #16877e;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.route-search-form button:hover {
+    background: #116b64;
+}
+
+.route-info {
+    max-width: 750px;
+    margin: 35px auto;
+    padding: 25px;
+    background: #e4f3f0;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.route-info h2 {
+    color: #123c3a;
+    margin-bottom: 12px;
+}
+
+.route-info p {
+    color: #52615f;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    .accessible-routes-container {
+        padding: 30px 5%;
+    }
+
+    .route-search-form {
+        padding: 22px;
+    }
+
+    .routes-header h1 {
+        font-size: 28px;
+    }
+}

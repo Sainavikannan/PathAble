@@ -1,0 +1,104 @@
+
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    background: linear-gradient(120deg, #e0f5ef, #f3faf7);
+}
+
+.register-card {
+    width: 100%;
+    max-width: 450px;
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.register-card h1 {
+    color: #123b36;
+    font-size: 30px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.register-card > p {
+    color: #64748b;
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.register-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.register-card label {
+    color: #334155;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.register-card input {
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    outline: none;
+}
+
+.register-card input:focus {
+    border-color: #087f70;
+    box-shadow: 0 0 0 2px rgba(8, 127, 112, 0.1);
+}
+
+.register-card button {
+    width: 100%;
+    margin-top: 5px;
+}
+
+.register-card button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.login-link {
+    margin-top: 22px;
+    color: #64748b;
+    text-align: center;
+}
+
+.login-link a,
+.home-link {
+    color: #087f70;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.home-link {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+}
+
+.error-message {
+    color: #dc2626 !important;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.success-message {
+    color: #15803d !important;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 480px) {
+    .register-card {
+        padding: 28px 22px;
+    }
+}
